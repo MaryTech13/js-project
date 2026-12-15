@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f2ec">
+  <meta name="description" content="Shop the Maison Sillage fragrance wardrobe.">
+  <title>Shop | Maison Sillage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body data-requires-auth="true">
+  <div class="announcement">COMPLIMENTARY DELIVERY ON ORDERS OVER $90 <span>·</span> A LITTLE SOMETHING FOR YOUR NEXT ORDER</div>
+  <header class="site-header">
+    <div class="wrap header-inner d-flex align-items-center justify-content-between">
+      <button class="icon-button menu-button" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="icon icon-menu"></i></button>
+      <a class="wordmark" href="loggedin.html" aria-label="Maison Sillage home">Maison Sillage<small>the fragrance studio</small></a>
+      <nav class="main-nav d-flex align-items-center" id="mainNav" aria-label="Main navigation">
+        <a href="#collection">Shop all</a>
+        <a href="#collection" data-nav-filter="floral">Floral</a>
+        <a href="#collection" data-nav-filter="woody">Woody</a>
+        <a href="cart.html">Your favorites</a>
+      </nav>
+      <div class="header-actions d-flex align-items-center">
+        <span class="account-greeting" id="accountName"></span>
+        <a class="account-link" href="cart.html">Cart & favorites</a>
+        <button class="icon-button" id="searchFocus" type="button" aria-label="Search fragrances"><i class="icon icon-search"></i></button>
+        <button class="icon-button" id="cartOpen" type="button" aria-label="Open shopping bag"><i class="icon icon-shopping-bag"></i><span class="count" id="cartCount">0</span></button>
+        <button class="account-link logout-button" id="logoutButton" type="button">Log out</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="wrap signed-intro">
+      <div><span class="eyebrow">A little closer to yourself</span><h1>Welcome back<span id="welcomeName"></span>.</h1><p>Your next favorite scent is waiting in the wardrobe.</p></div>
+      <a class="primary-button" href="cart.html">View your bag <i class="icon icon-arrow-right"></i></a>
+    </section>
+    <section class="wrap collection" id="collection" aria-labelledby="collectionTitle">
+      <div class="section-heading d-flex flex-column flex-md-row justify-content-between align-items-md-end">
+        <div><span class="eyebrow">The fragrance wardrobe</span><h2 id="collectionTitle">Meet your next <em>favorite.</em></h2></div>
+        <p>From bright first impressions to something softer after dark. Find the notes you keep coming back to.</p>
+      </div>
+      <div class="catalog-tools d-flex flex-column-reverse flex-md-row justify-content-between align-items-stretch align-items-md-center">
+        <div class="filters d-flex flex-wrap align-items-center" role="group" aria-label="Filter by fragrance family">
+          <button class="filter-button active" data-filter="all" type="button" aria-pressed="true">All scents</button>
+          <button class="filter-button" data-filter="floral" type="button" aria-pressed="false">Floral</button>
+          <button class="filter-button" data-filter="woody" type="button" aria-pressed="false">Woody</button>
+          <button class="filter-button" data-filter="fresh" type="button" aria-pressed="false">Fresh</button>
+          <button class="filter-button" data-filter="amber" type="button" aria-pressed="false">Amber</button>
+        </div>
+        <label class="search"><i class="icon icon-search"></i><span class="sr-only">Search scents</span><input id="searchInput" type="search" placeholder="Search by name or note" autocomplete="off"></label>
+      </div>
+      <div class="product-grid row" id="productGrid" aria-live="polite"></div>
+    </section>
+    <section class="wrap newsletter row align-items-center" aria-labelledby="newsletterTitle">
+      <div class="col-md-6"><h2 id="newsletterTitle">Notes from the studio</h2><p>New scents, little rituals, and the occasional good thing in your inbox.</p></div>
+      <form class="newsletter-form col-md-6 d-flex" id="newsletterForm"><label class="sr-only" for="emailInput">Email address</label><input id="emailInput" type="email" placeholder="Your email address" required><button type="submit">JOIN US <i class="icon icon-arrow-right"></i></button></form>
+    </section>
+  </main>
+
+  <footer class="wrap d-flex align-items-center justify-content-between"><span>© 2026 MAISON SILLAGE · SCENT, FOUND.</span><div class="footer-links d-flex"><a href="cart.html">Your bag & favorites</a><a href="index.html">Store home</a></div></footer>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="cart-panel" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="cart-head d-flex justify-content-between align-items-center"><h2 id="cartTitle">Your bag <span id="cartHeadingCount">(0)</span></h2><button class="icon-button" id="cartClose" type="button" aria-label="Close shopping bag"><i class="icon icon-x"></i></button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="subtotal d-flex justify-content-between"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div><button class="primary-button checkout" id="checkoutButton" type="button">View bag and checkout <i class="icon icon-arrow-right"></i></button></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js?v=3" defer></script>
+  <script src="js/session-ui.js" defer></script>
+</body>
+</html>

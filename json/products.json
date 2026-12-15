@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Santal Veil",
+    "family": "woody",
+    "notes": "Sandalwood · fig · soft musk",
+    "price": 88,
+    "label": "Bestseller",
+    "image": "images/santal-veil.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Petal No. 5",
+    "family": "floral",
+    "notes": "Rose · peony · pink pepper",
+    "price": 76,
+    "label": "New",
+    "image": "images/petal-no-5.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Sunday Skin",
+    "family": "fresh",
+    "notes": "Bergamot · neroli · clean linen",
+    "price": 82,
+    "label": "Everyday",
+    "image": "images/sunday-skin.jpg"
+  },
+  {
+    "id": 4,
+    "name": "After Hours",
+    "family": "amber",
+    "notes": "Black vanilla · amber · cacao",
+    "price": 94,
+    "label": "The evening edit",
+    "image": "images/after-hours.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Citrus Study",
+    "family": "fresh",
+    "notes": "Yuzu · green tea · cedar",
+    "price": 72,
+    "label": "Light & bright",
+    "image": "images/citrus-study.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Rosewood Muse",
+    "family": "woody",
+    "notes": "Rosewood · iris · incense",
+    "price": 90,
+    "label": "Studio favorite",
+    "image": "images/rosewood-muse.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Soft Focus",
+    "family": "floral",
+    "notes": "Orange blossom · jasmine · skin musk",
+    "price": 84,
+    "label": "A soft floral",
+    "image": "images/soft-focus.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Golden Hour",
+    "family": "amber",
+    "notes": "Cardamom · amber · warm skin",
+    "price": 96,
+    "label": "Limited batch",
+    "image": "images/amber-hero.jpg"
+  }
+]
